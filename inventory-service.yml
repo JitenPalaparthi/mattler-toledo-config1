@@ -1,0 +1,4 @@
+inventory:
+  threshold: 21
+app:
+  message: "Hello from inventory-service.yml (multi-repos)"
